@@ -1,0 +1,12 @@
+# NAME: Bigo Live
+# AUTHOR: Muse (整合)
+# DOMAIN+KEYWORD, policy assigned by profile
+DOMAIN-SUFFIX,bigo.tv
+DOMAIN-SUFFIX,bigo.sg
+DOMAIN-SUFFIX,bigolive.tv
+DOMAIN-SUFFIX,bigovideo.tv
+DOMAIN-SUFFIX,bigopay.tv
+DOMAIN-SUFFIX,bigocdn.com
+DOMAIN-SUFFIX,ibigo.tv
+DOMAIN-SUFFIX,bigowork.com
+DOMAIN-KEYWORD,bigo

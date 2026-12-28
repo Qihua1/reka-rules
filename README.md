@@ -6,6 +6,7 @@
 
 | 名称 | 说明 | 条数 | 拉取链接 |
 | --- | --- | --- | --- |
+| Bigo Live | Bigo Live 域名与关键词 | 9 | [Bigo.list](https://raw.githubusercontent.com/Qihua1/reka-rules/main/rules/Bigo.list) |
 | OpenAI | OpenAI / ChatGPT / Sora 域名、关键词与 ChatGPT Voice 官方 IP | 881 | [OpenAI.list](https://raw.githubusercontent.com/Qihua1/reka-rules/main/rules/OpenAI.list) |
 
 ## 使用方法（Reka）
