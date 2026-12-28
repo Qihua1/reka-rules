@@ -3,8 +3,8 @@
 // Keys read from $persistentStore: relay_surge_key / relay_pipe_key
 (function () {
   var TARGETS = {
-    surge: { base: "http://100.80.17.56:6171", keyName: "relay_surge_key", header: "X-Key" },
-    pipe: { base: "http://100.116.26.79:6172", keyName: "relay_pipe_key", header: "X-Key" }
+    surge: { base: "http://surge-1.tail7fca0b.ts.net:6171", keyName: "relay_surge_key", header: "X-Key" },
+    pipe: { base: "http://iphone.tail7fca0b.ts.net:6172", keyName: "relay_pipe_key", header: "X-Key" }
   };
   function done(obj) { $done({ title: "relay", content: JSON.stringify(obj) }); }
   var arg;
