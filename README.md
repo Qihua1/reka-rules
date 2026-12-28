@@ -7,7 +7,7 @@
 | 名称 | 说明 | 条数 | 拉取链接 |
 | --- | --- | --- | --- |
 | Douyin | 抖音（含世界广场）域名与关键词 | 23 | [Douyin.list](https://raw.githubusercontent.com/Qihua1/reka-rules/main/rules/Douyin.list) |
-| Cloudflare | Cloudflare 人机验证（Turnstile/挑战页） | 2 | [Cloudflare.list](https://raw.githubusercontent.com/Qihua1/reka-rules/main/rules/Cloudflare.list) |
+| Cloudflare | Cloudflare 人机验证（Turnstile/挑战页） | 1 | [Cloudflare.list](https://raw.githubusercontent.com/Qihua1/reka-rules/main/rules/Cloudflare.list) |
 | Bigo Live | Bigo Live 域名与关键词 | 9 | [Bigo.list](https://raw.githubusercontent.com/Qihua1/reka-rules/main/rules/Bigo.list) |
 | OpenAI | OpenAI / ChatGPT / Sora 域名、关键词与 ChatGPT Voice 官方 IP | 881 | [OpenAI.list](https://raw.githubusercontent.com/Qihua1/reka-rules/main/rules/OpenAI.list) |
 
