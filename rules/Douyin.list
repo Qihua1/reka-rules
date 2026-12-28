@@ -1,0 +1,26 @@
+# NAME: Douyin
+# AUTHOR: Muse (整合)
+# DOMAIN+KEYWORD, policy assigned by profile
+DOMAIN-SUFFIX,douyin.com
+DOMAIN-SUFFIX,douyinvod.com
+DOMAIN-SUFFIX,douyinpic.com
+DOMAIN-SUFFIX,douyincdn.com
+DOMAIN-SUFFIX,douyinstatic.com
+DOMAIN-SUFFIX,douyinliving.com
+DOMAIN-SUFFIX,douyinpay.com
+DOMAIN-SUFFIX,douyinec.com
+DOMAIN-SUFFIX,douyinact.com
+DOMAIN-SUFFIX,idouyinvod.com
+DOMAIN-SUFFIX,idouyinpic.com
+DOMAIN-SUFFIX,idouyinstatic.com
+DOMAIN-SUFFIX,idouyinliving.com
+DOMAIN-SUFFIX,iesdouyin.com
+DOMAIN-SUFFIX,amemv.com
+DOMAIN-SUFFIX,amemv.cn
+DOMAIN-SUFFIX,snssdk.com
+DOMAIN-SUFFIX,isnssdk.com
+DOMAIN-SUFFIX,bytedance.com
+DOMAIN-SUFFIX,bytednsdoc.com
+DOMAIN-SUFFIX,zjcdn.com
+DOMAIN-SUFFIX,bytecdn.cn
+DOMAIN-KEYWORD,douyin
