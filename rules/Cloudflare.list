@@ -1,0 +1,5 @@
+# NAME: Cloudflare Challenge
+# AUTHOR: Muse (整合)
+# DOMAIN+KEYWORD, policy assigned by profile
+DOMAIN-SUFFIX,challenges.cloudflare.com
+DOMAIN-KEYWORD,challenges
