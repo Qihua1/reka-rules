@@ -67,6 +67,29 @@
     return obj; // unsupported jq: leave unchanged
   }
   try {
+    if (cfg.op === 'url_replace') {
+      var t = parseArgs(cfg.expr)[0];
+      var url = ($request && $request.url) || '';
+      var m = cfg.pattern ? url.match(new RegExp(cfg.pattern)) : null;
+      var out = String(t).replace(/\$\{urlMatch\.(\d+)\}/g, function (_, n) {
+        return m && m[+n] != null ? m[+n] : '';
+      }).replace(/\$\{url\}/g, url);
+      $done({ url: out }); return;
+    }
+    if (cfg.op === 'jq_file') {
+      var jqUrl = parseArgs(cfg.expr)[0];
+      $httpClient.get({ url: jqUrl, timeout: 30 }, function (err, resp, data) {
+        try {
+          if (err || !data) { $done({}); return; }
+          var o = JSON.parse(body);
+          // strip jq comments, apply each top-level statement via subset impl
+          var prog = String(data).replace(/^\s*#.*$/gm, '').trim();
+          o = applyJq(o, prog);
+          $done({ body: JSON.stringify(o) });
+        } catch (e) { $done({}); }
+      });
+      return;
+    }
     if (cfg.op === 'mock' || cfg.op === 'mock_file') {
       var a = parseArgs(cfg.expr);
       $done({ response: { status: 200, headers: { 'Content-Type': a[0] === 'json' ? 'application/json' : 'text/plain' }, body: typeof a[1] === 'string' ? a[1] : JSON.stringify(a[1]) } });
