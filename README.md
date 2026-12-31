@@ -10,6 +10,8 @@
 | Cloudflare | Cloudflare 人机验证（Turnstile/挑战页） | 1 | [Cloudflare.list](https://raw.githubusercontent.com/Qihua1/reka-rules/main/rules/Cloudflare.list) |
 | Bigo Live | Bigo Live 域名与关键词 | 9 | [Bigo.list](https://raw.githubusercontent.com/Qihua1/reka-rules/main/rules/Bigo.list) |
 | Muse | Muse / Meta AI 相关域名 | 17 | [Muse.list](https://raw.githubusercontent.com/Qihua1/reka-rules/main/rules/Muse.list) |
+| Antigravity | Google Antigravity / Gemini API / 登录与更新 | 12 | [Antigravity.list](https://raw.githubusercontent.com/Qihua1/reka-rules/main/rules/Antigravity.list) |
+| AI | 除中国外全部 AI | 274 | [AI.list](https://raw.githubusercontent.com/Qihua1/reka-rules/main/rules/AI.list) |
 | OpenAI | OpenAI / ChatGPT / Sora 域名、关键词与 ChatGPT Voice 官方 IP | 881 | [OpenAI.list](https://raw.githubusercontent.com/Qihua1/reka-rules/main/rules/OpenAI.list) |
 
 ## 使用方法（Reka）
